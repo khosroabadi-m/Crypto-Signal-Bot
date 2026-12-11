@@ -2,49 +2,49 @@
   "BTCUSDT": {
     "profile_id": "KHOSRO_SMC",
     "direction": "SHORT",
-    "entry": 47441.81,
-    "stopLoss": 48079.994569,
-    "takeProfit": 46101.622405,
-    "tp1": 46101.622405,
-    "tp2": 46101.622405,
-    "sl": 48079.994569,
-    "rr": 2.1,
-    "score": 69.92,
-    "risk": "MEDIUM",
+    "entry": 46576.16,
+    "stopLoss": 47202.276853,
+    "takeProfit": 45323.926294,
+    "tp1": 45323.926294,
+    "tp2": 45323.926294,
+    "sl": 47202.276853,
+    "rr": 2.0,
+    "score": 58.32,
+    "risk": "HIGH",
     "status": "OPEN",
-    "issuedAt": "2026-12-10T18:59:39.095309+00:00",
-    "issuedAtEpoch": 1796929179,
+    "issuedAt": "2026-12-11T09:35:13.330296+00:00",
+    "issuedAtEpoch": 1796981713,
     "version": "13.0.0",
     "components": [
       {
         "name": "order_flow",
-        "score": 0.63,
-        "detail": "delta=-0.35 cp=0.44"
+        "score": 0.578,
+        "detail": "delta=-0.20 cp=0.45"
       },
       {
         "name": "volume_profile",
         "score": 0.95,
-        "detail": "POC=4.752e+04"
+        "detail": "POC=4.754e+04"
       },
       {
         "name": "sweep",
-        "score": 0.913,
-        "detail": "swept high 4.768e+04"
+        "score": 0.35,
+        "detail": "none"
       },
       {
         "name": "rsi",
         "score": 0.55,
-        "detail": "RSI=37.1"
+        "detail": "RSI=41.8"
       },
       {
         "name": "macd",
-        "score": 0.7,
-        "detail": "hist=-3.098"
+        "score": 0.2,
+        "detail": "hist=18.59"
       },
       {
         "name": "moving_average",
         "score": 1.0,
-        "detail": "EMA21=4.792e+04"
+        "detail": "EMA21=4.682e+04"
       },
       {
         "name": "ai_committee",
@@ -52,29 +52,29 @@
         "detail": "no AI"
       }
     ],
-    "id": "sig_BTCUSDT_1796929179"
+    "id": "sig_BTCUSDT_1796981713"
   },
   "ETHUSDT": {
     "profile_id": "KHOSRO_SMC",
     "direction": "SHORT",
-    "entry": 1464.57,
-    "stopLoss": 1487.23614,
-    "takeProfit": 1419.23772,
-    "tp1": 1419.23772,
-    "tp2": 1419.23772,
-    "sl": 1487.23614,
+    "entry": 1444.0,
+    "stopLoss": 1464.918899,
+    "takeProfit": 1402.162202,
+    "tp1": 1402.162202,
+    "tp2": 1402.162202,
+    "sl": 1464.918899,
     "rr": 2.0,
-    "score": 64.15,
+    "score": 62.37,
     "risk": "HIGH",
     "status": "OPEN",
-    "issuedAt": "2026-12-10T18:59:39.096603+00:00",
-    "issuedAtEpoch": 1796929179,
+    "issuedAt": "2026-12-11T09:35:13.331376+00:00",
+    "issuedAtEpoch": 1796981713,
     "version": "13.0.0",
     "components": [
       {
         "name": "order_flow",
-        "score": 0.589,
-        "detail": "delta=-0.25 cp=0.47"
+        "score": 0.643,
+        "detail": "delta=-0.39 cp=0.44"
       },
       {
         "name": "volume_profile",
@@ -83,78 +83,23 @@
       },
       {
         "name": "sweep",
-        "score": 0.754,
-        "detail": "swept high 1476"
+        "score": 0.35,
+        "detail": "none"
       },
       {
         "name": "rsi",
         "score": 0.55,
-        "detail": "RSI=44.4"
-      },
-      {
-        "name": "macd",
-        "score": 0.2,
-        "detail": "hist=0.4415"
-      },
-      {
-        "name": "moving_average",
-        "score": 1.0,
-        "detail": "EMA21=1470"
-      },
-      {
-        "name": "ai_committee",
-        "score": 0.5,
-        "detail": "no AI"
-      }
-    ],
-    "id": "sig_ETHUSDT_1796929179"
-  },
-  "SOLUSDT": {
-    "profile_id": "KHOSRO_SMC",
-    "direction": "SHORT",
-    "entry": 59.11,
-    "stopLoss": 59.870863,
-    "takeProfit": 57.512187,
-    "tp1": 57.512187,
-    "tp2": 57.512187,
-    "sl": 59.870863,
-    "rr": 2.1,
-    "score": 69.29,
-    "risk": "MEDIUM",
-    "status": "OPEN",
-    "issuedAt": "2026-12-10T18:59:39.097865+00:00",
-    "issuedAtEpoch": 1796929179,
-    "version": "13.0.0",
-    "components": [
-      {
-        "name": "order_flow",
-        "score": 0.695,
-        "detail": "delta=-0.54 cp=0.42"
-      },
-      {
-        "name": "volume_profile",
-        "score": 0.95,
-        "detail": "POC=59.85"
-      },
-      {
-        "name": "sweep",
-        "score": 0.776,
-        "detail": "swept high 59.73"
-      },
-      {
-        "name": "rsi",
-        "score": 0.55,
-        "detail": "RSI=33.9"
+        "detail": "RSI=44.8"
       },
       {
         "name": "macd",
         "score": 0.7,
-        "detail": "hist=-0.01956"
+        "detail": "hist=-0.0466"
       },
       {
         "name": "moving_average",
         "score": 1.0,
-        "detail": "EMA21=59.69"
+        "detail": "EMA21=1449"
       },
       {
         "name": "ai_committee",
@@ -162,34 +107,144 @@
         "detail": "no AI"
       }
     ],
-    "id": "sig_SOLUSDT_1796929179"
+    "id": "sig_ETHUSDT_1796981713"
   },
-  "BNBUSDT": {
+  "SOLUSDT": {
     "profile_id": "KHOSRO_SMC",
     "direction": "SHORT",
-    "entry": 443.43,
-    "stopLoss": 449.151549,
-    "takeProfit": 431.986903,
-    "tp1": 431.986903,
-    "tp2": 431.986903,
-    "sl": 449.151549,
+    "entry": 57.04,
+    "stopLoss": 57.905867,
+    "takeProfit": 55.308266,
+    "tp1": 55.308266,
+    "tp2": 55.308266,
+    "sl": 57.905867,
     "rr": 2.0,
-    "score": 61.65,
+    "score": 61.8,
     "risk": "HIGH",
     "status": "OPEN",
-    "issuedAt": "2026-12-10T18:59:39.099085+00:00",
-    "issuedAtEpoch": 1796929179,
+    "issuedAt": "2026-12-11T09:35:13.332360+00:00",
+    "issuedAtEpoch": 1796981713,
     "version": "13.0.0",
     "components": [
       {
         "name": "order_flow",
-        "score": 0.606,
-        "detail": "delta=-0.25 cp=0.42"
+        "score": 0.614,
+        "detail": "delta=-0.19 cp=0.36"
       },
       {
         "name": "volume_profile",
         "score": 0.95,
-        "detail": "POC=450"
+        "detail": "POC=62.02"
+      },
+      {
+        "name": "sweep",
+        "score": 0.35,
+        "detail": "none"
+      },
+      {
+        "name": "rsi",
+        "score": 0.55,
+        "detail": "RSI=35.8"
+      },
+      {
+        "name": "macd",
+        "score": 0.7,
+        "detail": "hist=-0.02843"
+      },
+      {
+        "name": "moving_average",
+        "score": 1.0,
+        "detail": "EMA21=57.7"
+      },
+      {
+        "name": "ai_committee",
+        "score": 0.5,
+        "detail": "no AI"
+      }
+    ],
+    "id": "sig_SOLUSDT_1796981713"
+  },
+  "BNBUSDT": {
+    "profile_id": "KHOSRO_SMC",
+    "direction": "SHORT",
+    "entry": 439.97,
+    "stopLoss": 445.125826,
+    "takeProfit": 429.658348,
+    "tp1": 429.658348,
+    "tp2": 429.658348,
+    "sl": 445.125826,
+    "rr": 2.0,
+    "score": 62.67,
+    "risk": "HIGH",
+    "status": "OPEN",
+    "issuedAt": "2026-12-11T09:35:13.333420+00:00",
+    "issuedAtEpoch": 1796981713,
+    "version": "13.0.0",
+    "components": [
+      {
+        "name": "order_flow",
+        "score": 0.502,
+        "detail": "delta=+0.07 cp=0.44"
+      },
+      {
+        "name": "volume_profile",
+        "score": 0.95,
+        "detail": "POC=453.5"
+      },
+      {
+        "name": "sweep",
+        "score": 0.769,
+        "detail": "swept high 441.4"
+      },
+      {
+        "name": "rsi",
+        "score": 0.55,
+        "detail": "RSI=45.7"
+      },
+      {
+        "name": "macd",
+        "score": 0.2,
+        "detail": "hist=0.0274"
+      },
+      {
+        "name": "moving_average",
+        "score": 1.0,
+        "detail": "EMA21=440.9"
+      },
+      {
+        "name": "ai_committee",
+        "score": 0.5,
+        "detail": "no AI"
+      }
+    ],
+    "id": "sig_BNBUSDT_1796981713"
+  },
+  "XRPUSDT": {
+    "profile_id": "KHOSRO_SMC",
+    "direction": "SHORT",
+    "entry": 0.7779,
+    "stopLoss": 0.787401,
+    "takeProfit": 0.758898,
+    "tp1": 0.758898,
+    "tp2": 0.758898,
+    "sl": 0.787401,
+    "rr": 2.0,
+    "score": 58.77,
+    "risk": "HIGH",
+    "status": "OPEN",
+    "issuedAt": "2026-12-11T09:35:13.334445+00:00",
+    "issuedAtEpoch": 1796981713,
+    "version": "13.0.0",
+    "components": [
+      {
+        "name": "order_flow",
+        "score": 0.601,
+        "detail": "delta=-0.27 cp=0.45"
+      },
+      {
+        "name": "volume_profile",
+        "score": 0.95,
+        "detail": "POC=0.8024"
       },
       {
         "name": "sweep",
@@ -203,13 +258,13 @@
       },
       {
         "name": "macd",
-        "score": 0.7,
-        "detail": "hist=-0.08693"
+        "score": 0.2,
+        "detail": "hist=0.0002786"
       },
       {
         "name": "moving_average",
         "score": 1.0,
-        "detail": "EMA21=446"
+        "detail": "EMA21=0.7818"
       },
       {
         "name": "ai_committee",
@@ -217,181 +272,126 @@
         "detail": "no AI"
       }
     ],
-    "id": "sig_BNBUSDT_1796929179"
-  },
-  "XRPUSDT": {
-    "profile_id": "KHOSRO_SMC",
-    "direction": "SHORT",
-    "entry": 0.7963,
-    "stopLoss": 0.808018,
-    "takeProfit": 0.772863,
-    "tp1": 0.772863,
-    "tp2": 0.772863,
-    "sl": 0.808018,
-    "rr": 2.0,
-    "score": 65.33,
-    "risk": "HIGH",
-    "status": "OPEN",
-    "issuedAt": "2026-12-10T18:59:39.100121+00:00",
-    "issuedAtEpoch": 1796929179,
-    "version": "13.0.0",
-    "components": [
-      {
-        "name": "order_flow",
-        "score": 0.491,
-        "detail": "delta=+0.12 cp=0.43"
-      },
-      {
-        "name": "volume_profile",
-        "score": 0.95,
-        "detail": "POC=0.7993"
-      },
-      {
-        "name": "sweep",
-        "score": 0.777,
-        "detail": "swept high 0.8011"
-      },
-      {
-        "name": "rsi",
-        "score": 0.55,
-        "detail": "RSI=41.1"
-      },
-      {
-        "name": "macd",
-        "score": 0.7,
-        "detail": "hist=-0.0003356"
-      },
-      {
-        "name": "moving_average",
-        "score": 1.0,
-        "detail": "EMA21=0.8007"
-      },
-      {
-        "name": "ai_committee",
-        "score": 0.5,
-        "detail": "no AI"
-      }
-    ],
-    "id": "sig_XRPUSDT_1796929179"
+    "id": "sig_XRPUSDT_1796981713"
   },
   "ADAUSDT__PENTA_F1": {
     "profile_id": "PENTA_F1",
     "symbol": "ADAUSDT",
     "direction": "SHORT",
-    "entry": 0.1278,
-    "stopLoss": 0.1298569464,
-    "takeProfit": 0.1236861072,
-    "tp1": 0.1236861072,
-    "tp2": 0.1236861072,
-    "sl": 0.1298569464,
+    "entry": 0.1242,
+    "stopLoss": 0.1261147896,
+    "takeProfit": 0.1203704209,
+    "tp1": 0.1203704209,
+    "tp2": 0.1203704209,
+    "sl": 0.1261147896,
     "rr": 2.0,
     "score": 0.0,
-    "risk": "1.6095",
+    "risk": "1.5417",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 22:29:39",
-    "issuedAtEpoch": 1796929182,
-    "timestamp": 1796929182,
+    "issuedAt": "2026-12-11 13:05:13",
+    "issuedAtEpoch": 1796981716,
+    "timestamp": 1796981716,
+    "exit_mode": "FIXED"
+  },
+  "ATOMUSDT__PENTA_F1": {
+    "profile_id": "PENTA_F1",
+    "symbol": "ATOMUSDT",
+    "direction": "SHORT",
+    "entry": 0.9938,
+    "stopLoss": 1.0089202568,
+    "takeProfit": 0.9635594864,
+    "tp1": 0.9635594864,
+    "tp2": 0.9635594864,
+    "sl": 1.0089202568,
+    "rr": 2.0,
+    "score": 0.0,
+    "risk": "1.5215",
+    "status": "OPEN",
+    "components": [],
+    "issuedAt": "2026-12-11 13:05:13",
+    "issuedAtEpoch": 1796981716,
+    "timestamp": 1796981716,
     "exit_mode": "FIXED"
   },
   "AVAXUSDT__PENTA_F1": {
     "profile_id": "PENTA_F1",
     "symbol": "AVAXUSDT",
     "direction": "SHORT",
-    "entry": 5.698,
-    "stopLoss": 5.7971446854,
-    "takeProfit": 5.4997106293,
-    "tp1": 5.4997106293,
-    "tp2": 5.4997106293,
-    "sl": 5.7971446854,
+    "entry": 5.562,
+    "stopLoss": 5.6536883738,
+    "takeProfit": 5.3786232524,
+    "tp1": 5.3786232524,
+    "tp2": 5.3786232524,
+    "sl": 5.6536883738,
     "rr": 2.0,
     "score": 0.0,
-    "risk": "1.7400",
+    "risk": "1.6485",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 22:29:39",
-    "issuedAtEpoch": 1796929182,
-    "timestamp": 1796929182,
+    "issuedAt": "2026-12-11 13:05:13",
+    "issuedAtEpoch": 1796981716,
+    "timestamp": 1796981716,
     "exit_mode": "FIXED"
   },
   "BNBUSDT__PENTA_F1": {
     "profile_id": "PENTA_F1",
     "symbol": "BNBUSDT",
     "direction": "SHORT",
-    "entry": 443.679,
-    "stopLoss": 450.5620549239,
-    "takeProfit": 429.9128901522,
-    "tp1": 429.9128901522,
-    "tp2": 429.9128901522,
-    "sl": 450.5620549239,
+    "entry": 439.03,
+    "stopLoss": 445.3369325726,
+    "takeProfit": 426.4161348547,
+    "tp1": 426.4161348547,
+    "tp2": 426.4161348547,
+    "sl": 445.3369325726,
     "rr": 2.0,
     "score": 0.0,
-    "risk": "1.5514",
+    "risk": "1.4366",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 22:29:39",
-    "issuedAtEpoch": 1796929182,
-    "timestamp": 1796929182,
+    "issuedAt": "2026-12-11 13:05:13",
+    "issuedAtEpoch": 1796981716,
+    "timestamp": 1796981716,
     "exit_mode": "FIXED"
   },
   "BTCUSDT__PENTA_F1": {
     "profile_id": "PENTA_F1",
     "symbol": "BTCUSDT",
     "direction": "SHORT",
-    "entry": 47503.6,
-    "stopLoss": 48404.7667298246,
-    "takeProfit": 45701.2665403509,
-    "tp1": 45701.2665403509,
-    "tp2": 45701.2665403509,
-    "sl": 48404.7667298246,
+    "entry": 46511.3,
+    "stopLoss": 47304.1031212137,
+    "takeProfit": 44925.6937575727,
+    "tp1": 44925.6937575727,
+    "tp2": 44925.6937575727,
+    "sl": 47304.1031212137,
     "rr": 2.0,
     "score": 0.0,
-    "risk": "1.8970",
+    "risk": "1.7045",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 22:29:39",
-    "issuedAtEpoch": 1796929182,
-    "timestamp": 1796929182,
+    "issuedAt": "2026-12-11 13:05:13",
+    "issuedAtEpoch": 1796981716,
+    "timestamp": 1796981716,
     "exit_mode": "FIXED"
   },
-  "DOGEUSDT__PENTA_F1": {
-    "profile_id": "PENTA_F1",
-    "symbol": "DOGEUSDT",
-    "direction": "SHORT",
-    "entry": 0.04799,
-    "stopLoss": 0.0488613455,
-    "takeProfit": 0.046247309,
-    "tp1": 0.046247309,
-    "tp2": 0.046247309,
-    "sl": 0.0488613455,
-    "rr": 2.0,
-    "score": 0.0,
-    "risk": "1.8157",
-    "status": "OPEN",
-    "components": [],
-    "issuedAt": "2026-12-10 22:29:39",
-    "issuedAtEpoch": 1796929182,
-    "timestamp": 1796929182,
-    "exit_mode": "FIXED"
-  },
-  "ETHUSDT__TITAN_S3": {
+  "BNBUSDT__TITAN_S3": {
     "profile_id": "TITAN_S3",
-    "symbol": "ETHUSDT",
+    "symbol": "BNBUSDT",
     "direction": "LONG",
-    "entry": 1464.57,
-    "stopLoss": 1405.9871999999998,
+    "entry": 439.97,
+    "stopLoss": 422.3712,
     "takeProfit": 0.0,
     "tp1": 0.0,
     "tp2": 0.0,
-    "sl": 1405.9871999999998,
+    "sl": 422.3712,
     "rr": 2.0,
     "score": 0.0,
     "risk": "LOW",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 18:59:43",
-    "issuedAtEpoch": 1796929183,
-    "timestamp": 1796929183,
+    "issuedAt": "2026-12-11 09:35:17",
+    "issuedAtEpoch": 1796981717,
+    "timestamp": 1796981717,
     "sl_pct": 0.04,
     "trail_activate": 0.003,
     "trail_lock": 0.9,
@@ -402,44 +402,92 @@
     "profile_id": "TITAN_S3",
     "symbol": "LTCUSDT",
     "direction": "LONG",
-    "entry": 35.77,
-    "stopLoss": 34.339200000000005,
+    "entry": 36.35,
+    "stopLoss": 34.896,
     "takeProfit": 0.0,
     "tp1": 0.0,
     "tp2": 0.0,
-    "sl": 34.339200000000005,
+    "sl": 34.896,
     "rr": 2.0,
     "score": 0.0,
     "risk": "LOW",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 18:59:44",
-    "issuedAtEpoch": 1796929184,
-    "timestamp": 1796929184,
+    "issuedAt": "2026-12-11 09:35:18",
+    "issuedAtEpoch": 1796981718,
+    "timestamp": 1796981718,
     "sl_pct": 0.04,
     "trail_activate": 0.003,
     "trail_lock": 0.9,
     "max_hold_candles": 120,
     "scenario_id": "S3"
   },
-  "LTCUSDT__TITAN_B1": {
-    "profile_id": "TITAN_B1",
-    "symbol": "LTCUSDT",
+  "NEARUSDT__TITAN_S3": {
+    "profile_id": "TITAN_S3",
+    "symbol": "NEARUSDT",
     "direction": "LONG",
-    "entry": 35.77,
-    "stopLoss": 34.339200000000005,
+    "entry": 2.588,
+    "stopLoss": 2.48448,
     "takeProfit": 0.0,
     "tp1": 0.0,
     "tp2": 0.0,
-    "sl": 34.339200000000005,
+    "sl": 2.48448,
     "rr": 2.0,
     "score": 0.0,
     "risk": "LOW",
     "status": "OPEN",
     "components": [],
-    "issuedAt": "2026-12-10 18:59:45",
-    "issuedAtEpoch": 1796929185,
-    "timestamp": 1796929185,
+    "issuedAt": "2026-12-11 09:35:19",
+    "issuedAtEpoch": 1796981719,
+    "timestamp": 1796981719,
+    "sl_pct": 0.04,
+    "trail_activate": 0.003,
+    "trail_lock": 0.9,
+    "max_hold_candles": 120,
+    "scenario_id": "S3"
+  },
+  "BNBUSDT__TITAN_B1": {
+    "profile_id": "TITAN_B1",
+    "symbol": "BNBUSDT",
+    "direction": "LONG",
+    "entry": 439.97,
+    "stopLoss": 422.3712,
+    "takeProfit": 0.0,
+    "tp1": 0.0,
+    "tp2": 0.0,
+    "sl": 422.3712,
+    "rr": 2.0,
+    "score": 0.0,
+    "risk": "LOW",
+    "status": "OPEN",
+    "components": [],
+    "issuedAt": "2026-12-11 09:35:20",
+    "issuedAtEpoch": 1796981720,
+    "timestamp": 1796981720,
+    "sl_pct": 0.04,
+    "trail_activate": 0.003,
+    "trail_lock": 0.9,
+    "max_hold_candles": 96,
+    "scenario_id": "B1"
+  },
+  "NEARUSDT__TITAN_B1": {
+    "profile_id": "TITAN_B1",
+    "symbol": "NEARUSDT",
+    "direction": "LONG",
+    "entry": 2.588,
+    "stopLoss": 2.48448,
+    "takeProfit": 0.0,
+    "tp1": 0.0,
+    "tp2": 0.0,
+    "sl": 2.48448,
+    "rr": 2.0,
+    "score": 0.0,
+    "risk": "LOW",
+    "status": "OPEN",
+    "components": [],
+    "issuedAt": "2026-12-11 09:35:21",
+    "issuedAtEpoch": 1796981721,
+    "timestamp": 1796981721,
     "sl_pct": 0.04,
     "trail_activate": 0.003,
     "trail_lock": 0.9,
